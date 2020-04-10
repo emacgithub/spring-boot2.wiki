@@ -20,3 +20,15 @@ You can follow along with this [video](https://www.youtube.com/watch?v=upJ-Sm5Wt
 
 5. Choose Project location.  Where you want the project code to reside.
    [[images/intellij-spring-5.png]]
+
+6. Create a HelloController RestController in the same directory the DemoApplication java class is located.
+   * Add @RestController annotation to the HelloController class
+   * Create a "/hello" RequestMapping method.  This maps the url http://localhost:8080/hello to the sayHello method
+   [[images/intellij-spring-6.png]]
+
+7. Start the Spring-Boot application thru intellij
+   * Click on the green arrow next to the DemoApplication class to build and run the spring boot app
+   [[images/intellij-spring-7.png]]
+
+8. Hit our rest service using the /hello endpoint
+   [[images/intellij-spring-8.png]]
