@@ -10,7 +10,7 @@
    [[images/intellij-spring-3.png]]
 
 4. Choose Spring Web for Spring MVC features
-   [[images/intellij-spring-5.png]]
+   [[images/intellij-spring-4.png]]
 
 5. Choose Project location.  Where you want the project code to reside.
    [[images/intellij-spring-5.png]]
