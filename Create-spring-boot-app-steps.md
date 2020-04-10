@@ -1,5 +1,7 @@
 # Steps to create spring-boot app using intellij
 
+You can follow thru this [video](https://www.youtube.com/watch?v=upJ-Sm5WtYY&feature=youtu.be) on how to create a base spring-boot application using Spring MVC or you can follow the steps below
+
 1. Create a new project in IntelliJ
    [[images/intellij-spring-1.png]]
 
