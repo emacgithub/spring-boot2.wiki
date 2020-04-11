@@ -28,7 +28,7 @@ You can follow along with this [video](https://www.youtube.com/watch?v=upJ-Sm5Wt
 
 7. Start the Spring-Boot application thru intellij
    * Click on the green arrow next to the DemoApplication class to build and run the spring boot app
-   [[images/intellij-spring-7.png]]
+   [[images/intellij-spring-8.png]]
 
 8. Hit our rest service using the /hello endpoint
    [[images/intellij-spring-8.png]]
